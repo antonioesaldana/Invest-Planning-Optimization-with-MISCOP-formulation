@@ -1,0 +1,5 @@
+parameter,value
+discount_rate,0.08
+budget,600000000
+min_capacity_mw,300
+min_projects,3
