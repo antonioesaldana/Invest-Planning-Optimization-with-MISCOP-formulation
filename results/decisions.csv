@@ -1,0 +1,11 @@
+project_id,name,selected,initial_cost,technology,lifetime_years
+P01,Solar Farm Alpha,1,120000000,solar,25
+P02,Solar Farm Beta,0,95000000,solar,25
+P03,Wind Park North,0,180000000,wind,20
+P04,Wind Park South,0,160000000,wind,20
+P05,Gas Peaker Unit,0,75000000,gas,15
+P06,Battery Storage A,0,60000000,storage,12
+P07,Battery Storage B,0,55000000,storage,12
+P08,Hydro Small Run,1,200000000,hydro,40
+P09,Biomass Plant,0,90000000,biomass,20
+P10,Geothermal Unit,1,250000000,geothermal,30
